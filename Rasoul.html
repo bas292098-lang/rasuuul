@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Rasool Majeed</title>
+
+<style>
+
+/* Reset */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background-color:#0f172a;
+color:#e2e8f0;
+line-height:1.6;
+transition:0.4s;
+}
+
+/* Dark Mode */
+.dark{
+background:#020617;
+color:#f1f5f9;
+}
+
+/* Header */
+header{
+background:#06b6d4;
+color:#022c22;
+text-align:center;
+padding:40px 20px;
+}
+
+/* Navigation */
+nav{
+background:#0891b2;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+/* Main */
+main{
+width:80%;
+margin:20px auto;
+}
+
+/* Sections */
+section{
+background:#1e293b;
+padding:20px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.dark section{
+background:#020617;
+border:1px solid #06b6d4;
+}
+
+/* Button */
+button{
+padding:10px 15px;
+border:none;
+background:#22c55e;
+color:white;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+font-weight:bold;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+/* Footer */
+footer{
+background:#020617;
+color:#06b6d4;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Rasool Majeed Khanjar</h1>
+<p> Cybersecurity engineering </p>
+
+<button onclick="toggleDarkMode()">
+Toggle Dark Mode
+</button>
+
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+</nav>
+
+<main>
+
+<section id="about">
+<h2>About Me</h2>
+<p> I am Rasoul Majeed Khanjar, a 22-year-old student at Al-Isra University, Faculty of Engineering, Department of Cybersecurity Engineering. </p>
+
+<button onclick="welcomeMessage()">
+Click for Welcome Message
+</button>
+
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+
+<button onclick="showSkills()">
+Show My Skills
+</button>
+
+<ul id="skillsList" style="display:none;">
+<li>C++</li>
+<li>Java</li>
+<li>python</li>
+<li>SQL DBS</li>
+<li></li>
+</ul>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div>
+<h3>Web Designer</h3>
+<p>Web designer I designed a website to make it easier to access my information</p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Rasoul Majeed Khanjar</p>
+</footer>
+
+<script>
+
+window.onload = function(){
+alert("Welcome Rasool Majeed");
+}
+
+function toggleDarkMode(){
+document.body.classList.toggle("dark");
+}
+
+function welcomeMessage(){
+alert("Welcome to my page");
+}
+
+function showSkills(){
+
+let skills = document.getElementById("skillsList");
+
+if(skills.style.display === "none"){
+skills.style.display = "block";
+}else{
+skills.style.display = "none";
+}
+
+}
+
+</script>
+
+</body>
+</html>
